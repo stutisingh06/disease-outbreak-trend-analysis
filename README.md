@@ -135,7 +135,7 @@ The project provides an analytical overview of COVID-19 trends in India. It help
 ### Step 1: Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/disease-outbreak-trend-analysis.git
+git clone https://github.com/stutisingh06/disease-outbreak-trend-analysis.git
 ```
 
 ### Step 2: Navigate to the project folder
