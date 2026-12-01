@@ -2,11 +2,11 @@ import pandas as pd
 import matplotlib.pyplot as plt
 from pathlib import Path
 
-DATA = Path(r"C:\Users\MY HP\Desktop\disease outbreak trend anaylsis\new data\covid_main_cleaned.csv")
+DATA = Path("data/covid_main_cleaned.xlsx")
 OUT = Path("analysis_output")
 OUT.mkdir(exist_ok=True)
 
-df = pd.read_csv(DATA, parse_dates=["Date"])
+df = pd.read_excel(DATA, parse_dates=["Date"])
 required = {"Date", "State", "Confirmed", "Recovered", "Deceased", "Active"}
 missing = required - set(df.columns)
 if missing:
